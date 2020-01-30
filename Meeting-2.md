@@ -1,3 +1,5 @@
+(01/21/2020)
+
 - Brainstorming!!!
 
 - Discussed more features

@@ -1,3 +1,5 @@
+(1/28/2020)
+
 -Brainstorming!!!!
 
 -Discussed different types of Requirements 

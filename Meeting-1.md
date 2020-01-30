@@ -1,4 +1,4 @@
-Meeting 1
+(1/14/2020)
 
 -Discussed class schedules
 -TEAM Name ideas: 404 error, NULL team, the cookies, overflow, Fool Stackers, 

@@ -1,43 +1,49 @@
-Welcome to the The-Product-Hub wiki!
-# **The-Product-Hub**
+# The Product Hub: consult to get the best result
+![alt text](https://github.com/WSU-4110/The-Product-Hub/blob/master/images/logo1.jpeg "Logo")
+## - Collaborators to this project:
+**The Fool Stacker:**
+Dana Abuqalbin, Bandhanpreet Kaur, Noble Amarteifio, Marwan Abbas.
 
-![](RackMultipart20200421-4-1lt0fap_html_49ac0cb03196381.gif)
+#### - What you will need:
 
-**The Product Hub Web App**
+- Express Node JS
+- MySQL database
+- Visual Studio Code/Sublime/Any other application that is compatible with Express Node JS
 
-**About**
+#### - Dependencies for Node JS:
 
-**Purpose**
+- alert-node
+- body-parser
+- ejs
+- express
+- express-session
+- multer
+- mysql
+- mysql2
+- passport
+- passport-local
+- passport-local-mongoose
+- sequelize
+- sql
+- web-push
 
-.
+#### - DevDependencies:
 
-**Web Application Requirements**
+- chai
+- mocha
+- nodemailer
+- nodemon
 
-- Node.js
-- Command Prompt (gitbash/Windows command prompt)
-- Database software(SQL)
-- Web Browser
+#### - How to run the program:
 
-**Installation:**
-
-1. Run Node.js and the SQL Database
-
-Configure database credentials and parameters
-
-1. Download App Repository
-
-Type git clone, and then paste the URL: [https://github.com/WSU-4110/The-Product-Hub.git](https://github.com/WSU-4110/The-Product-Hub.git)
-
-1. Start Webserver(localhost:3000).
-
-Type node app.js/nodemon app.js in the command-line, to start the web application.
-
-**Contributors**
-
-Dana Albuqalbain [Team Leader]
-
-Marwan Abbas
-
-Noble Amarteifio
-
-Bandhanpreet Kaur
+- Clone or download our Github
+- Open the project on your application, we will show the steps for using it on Visual Studio Code.
+- Go to Extensions (Control + Shift + X)
+- Install Express and Enable it.
+- Open the terminal in VS Code and make sure you have installed all the dependencies.
+- Make sure you have your MySQL database up and running. Make a similar database, following all the credentials. You can view this in the app.js folder.
+- Run the command: node app.js
+- This commands starts the server and connects to the database.
+- Next, we will host the current workspace and open it in a browser (control + shift + P) and select Express.
+- This will start the server and listen to port 3000. Webserver(localhost:3000) .If your URL does not have a port or has a different port, please change it to 3000 and it will work.
+- Make sure you have the images in the images folder.

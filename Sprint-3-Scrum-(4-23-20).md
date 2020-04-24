@@ -1,0 +1,1 @@
+Worked and finished assignment 7, and finalized the sprint 3 items for the live demo. 

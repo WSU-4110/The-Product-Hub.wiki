@@ -1,0 +1,1 @@
+Discuss the progress of sprint 3 items and what is needed to finalize the website. Review the issues with the comment section. 

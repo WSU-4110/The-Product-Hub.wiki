@@ -1,0 +1,1 @@
+Discuss remaining sprint 3 items such as adding the review form and fixing the product form. Discuss the assignment 7 requirements. 
